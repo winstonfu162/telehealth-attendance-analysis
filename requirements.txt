@@ -1,0 +1,11 @@
+# Repository: https://github.com/winstonfu162/telehealth-attendance-analysis
+# Tested with Python 3.12.16. Keep both scripts and supplementary_workbook.xlsx
+# in this directory. From here, run in a fresh virtual environment:
+# python -m pip install -r requirements.txt
+# python analysis.py results
+# python figures.py results
+# analysis.py contains the study estimates and model inputs and checks 69 results.
+# figures.py uses the workbook for screening counts. The scripts do not rerun searches.
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
